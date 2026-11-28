@@ -147,4 +147,4 @@ La velocidad de movimiento del jugador se define en el bucle principal (`robin.x
 
 ## 👤 Autor
 
-**Axel** — [GitHub](https://github.com/TU-USUARIO)
+**Axel** — [GitHub](https://github.com/axprbo-source)
